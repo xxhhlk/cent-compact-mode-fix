@@ -187,4 +187,4 @@ cent-compact-mode-fix/
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0，见 [LICENSE](LICENSE)。
