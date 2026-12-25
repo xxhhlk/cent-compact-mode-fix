@@ -1,5 +1,9 @@
 # cent-compact-mode-fix
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 修复 **Cent Browser 5.2.1168.83（Chromium 134 内核）「紧凑模式重启后标签栏高度被还原」** 的二进制补丁工具链。
 
 项目为AI Agent 代完成。
